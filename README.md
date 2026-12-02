@@ -103,7 +103,7 @@ A CI runner focused on simplicity and developer control — no vendor lock-in, n
 <summary><b>🌌 Obliquity</b> — space-inspired software ecosystem</summary>
 <br>
 
-A software brand and experimental ecosystem focused on building polished, modern developer products — built around a space-inspired identity with equal weight on **engineering + design**.
+A software brand and experimental ecosystem focused on building polished, modern developer products — built around a space-inspired concept and a minimal identity with equal weight on **engineering + design**.
 
 **Stack:** `Next.js` `TypeScript`
 
