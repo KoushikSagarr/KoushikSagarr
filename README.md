@@ -85,7 +85,7 @@ The long-term vision behind SHADOW's memory layer. A private, self-hosted memory
 <summary><b>⚡ Drev CI</b> — lightweight self-hosted CI runner</summary>
 <br>
 
-A CI runner focused on simplicity and developer control — no vendor lock-in, no black boxes.
+A CI runner focused on simplicity and developer control — no vendor lock-in, no black boxes. Completely run and maintained on your own hardware.
 
 **Pipeline**
 
