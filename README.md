@@ -148,7 +148,7 @@ A software brand and experimental ecosystem focused on building polished, modern
 
 ## ⟡ Open Source
 
-Getting serious about open source — looking for projects where I can contribute, learn from experienced maintainers, and eventually maintain systems rather than just consume them.
+Getting serious about open source — looking for projects where I can contribute, learn from experienced maintainers, and eventually maintain and build systems, rather than just consume them.
 
 `AI` · `Developer Tools` · `DevOps` · `Infrastructure` · `Python` · `Go` · `TypeScript`
 
